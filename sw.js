@@ -1,4 +1,4 @@
-const C="forja-v2";const F=["./","index.html","config.js","manifest.json","icon-192.png","icon-512.png"];
+const C="forja-v3";const F=["./","index.html","config.js","importar.js","manifest.json","icon-192.png","icon-512.png"];
 // Login e banco do Firebase sempre pela rede
 const LIVE=/(firestore|identitytoolkit|securetoken|firebaseinstallations)\.googleapis\.com$/;
 self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(F)));self.skipWaiting()});
